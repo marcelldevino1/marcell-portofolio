@@ -192,24 +192,6 @@ const Hero = () => {
         >
           Full-stack Developer yang berfokus membangun produk web yang <span className="text-[#111] font-bold">cepat, terukur,</span> dan <span className="text-[#111] font-bold">menarik secara visual.</span>
         </motion.p>
-
-        {/* Tombol Mulai Proyek ini kita beri data-theme agar kursornya jadi hitam saat di-hover */}
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ delay: 1 }}
-          className="flex flex-col md:flex-row gap-6 items-center"
-        >
-          <button onClick={() => handleScrollTo('works')} data-theme="dark-cursor" className="group bg-gradient-to-r from-orange-500 to-orange-400 text-white pl-8 pr-6 py-4 rounded-full font-bold text-lg flex items-center gap-4 shadow-[0_0_30px_rgba(249,115,22,0.4)] hover:shadow-[0_0_40px_rgba(249,115,22,0.6)] hover:scale-105 transition-all duration-300 cursor-target">
-            <span>Mulai Proyek</span>
-            <ArrowRight size={20} className="group-hover:translate-x-1 transition-transform"/>
-          </button>
-          
-          <button onClick={() => handleScrollTo('works')} className="group bg-white text-[#111] px-8 py-4 rounded-full font-bold text-lg flex items-center gap-3 shadow-sm hover:shadow-md hover:bg-gray-50 transition-all duration-300 cursor-target">
-            <Play size={20} fill="currentColor" />
-            <span>Lihat Karya</span>
-          </button>
-        </motion.div>
       </div>
     </section>
   );
