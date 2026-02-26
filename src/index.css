@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background-color: #f4f4f5;
+  overflow-x: hidden;
+}
+
+.stroke-text {
+  -webkit-text-stroke-width: 2px;
+  -webkit-text-stroke-color: #111;
+  color: transparent;
+}

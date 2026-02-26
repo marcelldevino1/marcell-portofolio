@@ -1,0 +1,30 @@
+const projects = [
+  { 
+    title: "Landing Page Esport Team", 
+    category: "Landing page", 
+    year: "2026",
+    image: "/foto-1.png",
+    link: "https://bogidn.vercel.app/"
+  },
+  { 
+    title: "Managament Esport Team", 
+    category: "Dashboard Management System", 
+    year: "2024",
+    image: "/foto-2.png",
+    link: "https://aubo-office.vercel.app/"
+  },
+  { 
+    title: "Aplikasi Mobile Fintech", 
+    category: "Aplikasi Seluler", 
+    year: "2024",
+    image: "/foto-3.jpg",
+    link: "https://link-fintech.com"
+  },
+  { 
+    title: "Sistem Pemesanan Futsal", 
+    category: "Sistem Full Stack", 
+    year: "2024",
+    image: "/foto-4.jpg",
+    link: "https://link-futsal.com"
+  }
+];
