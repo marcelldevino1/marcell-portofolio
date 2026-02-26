@@ -69,7 +69,7 @@ const floatingBadges = [
   { text: "#Node.js", top: "35%", right: "12%", rotate: 15, delay: 0.5 },
   { text: "#Tailwind", bottom: "35%", left: "15%", rotate: 8, delay: 1.2 },
   { text: "#WebDev", bottom: "25%", right: "18%", rotate: -15, delay: 1.8 },
-  { text: "#Next.js", top: "18%", right: "30%", rotate: 6, delay: 2.5 },
+  { text: "#Laravel", top: "18%", right: "30%", rotate: 6, delay: 2.5 },
   { text: "#UI/UX", bottom: "20%", left: "30%", rotate: -8, delay: 0.8 }
 ];
 
@@ -253,7 +253,7 @@ const About = () => (
         Saya Marcell Devino, seorang Full Stack Developer yang menciptakan pengalaman digital yang cepat, terukur, dan imersif, menggabungkan kreativitas dengan ketepatan teknik.
       </h2>
       <p className="text-gray-400 text-base md:text-xl max-w-3xl mx-auto mb-16 leading-relaxed cursor-target">
-        Saya berspesialisasi dalam mengembangkan platform SaaS, produk berbasis AI, dan pengalaman web interaktif menggunakan teknologi seperti React, Next.js, dan Node.js.
+        Saya berspesialisasi dalam mengembangkan platform SaaS, produk berbasis AI, dan pengalaman web interaktif menggunakan teknologi seperti React, Laravel, dan Node.js.
       </p>
       
       {/* Tombol About ini kita beri data-theme karena warnanya oranye */}
